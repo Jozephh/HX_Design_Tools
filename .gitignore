@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Excel temp files
+~$*.xls*
+*.tmp
+
+# Virtual environments
+.venv/
+venv/
+
+# VS Code
+.vscode/
